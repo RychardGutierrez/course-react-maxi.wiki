@@ -45,6 +45,10 @@ Core Redux Concepts:
 ![Core redux diagraman](https://github.com/RychardGutierrez/course-react-maxi/assets/59939891/27786574-6932-4480-8bac-dfe5428e3713)
 
 
+***
+
+### The reducer function
+![reducer](https://github.com/RychardGutierrez/course-react-maxi/assets/59939891/4b1c51de-ee43-4604-a258-076a67e4f848)
 
 
 
